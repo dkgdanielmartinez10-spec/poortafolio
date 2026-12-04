@@ -1,0 +1,48 @@
+*{ margin:0; padding:0; box-sizing:border-box; font-family:Arial,"Helvetica Neue",Helvetica,sans-serif; }
+body{ background-color:rgb(248,247,247); color:#a32a2a; height:100%; overflow:hidden; }
+/*ocultar los input radio*/
+.tab-input{ display:none; }
+/*header*/
+header{ position:fixed; top:0; left:0; width:100%; height:70px; background-color:#dbe1ec; color:#000; z-index:100; padding:0.20px; box-shadow:0 7px 10px rgba(17,97,90,0.5); }
+.logo-area{ float:left; height:100%; display:inline-flex; align-items:center; gap:15px; }
+.logo-area img{ width:45px; height:45px; border-radius:50%; border:2px solid #23cbe9; object-fit:cover; }
+.logo-area h1{ font-size:1.2rem; font-weight:600; }
+.header-info{ float:right; height:100%; line-height:70px; font-size:0.9rem; color:rgba(230,135,119,0.5); margin-right:15px; }
+/*contenedor general*/
+.app-container{ position:absolute; bottom:0; width:100%; left:0; right:0; top:70px; }
+/*navegacion lateral*/
+aside{ position:absolute; top:0; bottom:0; left:0; width:260px; background-color:rgba(6,190,172,0.699); border-right:1px solid #054bbb; overflow-y:auto; }
+aside h3{ font-size:0.9rem; text-transform:uppercase; letter-spacing:1px; color:#cc2020; padding:0 25px 10px 30px; }
+.tab-label{ display:block; padding:12px 20px; color:#0e5ad4; text-decoration:none; cursor:pointer; transition:all 0.2s ease; border-left:4px solid transparent; user-select:none; }
+.tab-label:hover{ background-color:#0a5ae4; color:rgb(25,228,228); }
+/*contenedor derecho*/
+main{ position:absolute; top:0; bottom:0; left:260px; right:0; background-color:#c5ced6; padding:30px; overflow-y:auto; }
+.content-panel{ display:none; background:rgb(36,199,228); padding:30px; border-radius:12px; box-shadow:0 8px 8px -1px rgba(17,145,134,0.5); }
+.content-panel h2{ color:#244275; margin-bottom:15px; font-size:1.8rem; }
+.content-panel p{ color:#020813; line-height:1.6; margin-bottom:15px; }
+.content-panel img{ max-width:100%; }
+/*boton activo*/
+#tab-inicio:checked ~ .app-container aside label[for="tab-inicio"],
+#tab-nosotros:checked ~ .app-container aside label[for="tab-nosotros"],
+#tab-servicios:checked ~ .app-container aside label[for="tab-servicios"],
+#tab-portafolio:checked ~ .app-container aside label[for="tab-portafolio"],
+#tab-contacto:checked ~ .app-container aside label[for="tab-contacto"]{ background-color:rgb(255,254,254); color:#07297273; border-left-color:#2563eb; }
+/*panel visible*/
+#tab-inicio:checked ~ .app-container main #panel-inicio,
+#tab-nosotros:checked ~ .app-container main #panel-nosotros,
+#tab-servicios:checked ~ .app-container main #panel-servicios,
+#tab-portafolio:checked ~ .app-container main #panel-portafolio,
+#tab-contacto:checked ~ .app-container main #panel-contacto{ display:block; animation:fadeIn 0.3s ease-in-out; }
+@keyframes fadeIn{ from{opacity:0} to{opacity:1} }
+
+/* Celular: el menu lateral pasa arriba */
+@media (max-width:600px){
+    .header-info{ display:none; }
+    .logo-area{ padding-left:10px; }
+    .app-container{ display:flex; flex-direction:column; }
+    aside{ position:static; width:100%; flex-shrink:0; display:flex; flex-wrap:wrap; justify-content:center; border-right:0; }
+    aside h3{ display:none; }
+    .tab-label{ padding:10px 12px; border-left:0; border-bottom:4px solid transparent; }
+    main{ position:static; flex:1; min-height:0; padding:12px; }
+    .content-panel{ padding:18px; }
+}

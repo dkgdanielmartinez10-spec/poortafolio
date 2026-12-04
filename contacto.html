@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Contacto</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Menú -->
+    <header>
+        <div class="logo">D<span>M</span></div>
+        <nav>
+            <a href="index.html">Sobre mí</a>
+            <a href="proyectos.html">Proyectos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+        <div class="acciones">
+            <button type="button" id="boton-tema" class="boton-tema" aria-label="Cambiar tema">🌙</button>
+            <a href="https://dkgdanielmartinez10-spec.github.io/Hoja-de-Vida-/" class="boton" target="_blank" rel="noopener">Ver CV</a>
+        </div>
+    </header>
+
+    <section>
+        <h3>✉ Contacto</h3>
+        <div class="contacto">
+
+            <!-- Información de contacto -->
+            <div class="tarjeta">
+                <h4>Información de contacto</h4>
+                <p> Correo: dkgdanielmartinez10@gmail.com</p>
+                <p> Teléfono: 314 877 4475</p>
+                <p> Ciudad: Bello, Antioquia (Medellín)</p>
+
+                <iframe class="mapa" title="Mapa de Bello" loading="lazy" src="https://www.google.com/maps?q=Bello,Antioquia,Colombia&output=embed"></iframe>
+            </div>
+
+            <!-- Formulario: abre el correo para enviar el mensaje -->
+            <form class="tarjeta" action="mailto:dkgdanielmartinez10@gmail.com" method="post" enctype="text/plain">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="Nombre" required>
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="Correo" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="Mensaje" rows="5" required></textarea>
+
+                <button type="submit" class="boton">Enviar mensaje</button>
+            </form>
+
+        </div>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

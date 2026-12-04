@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="./src/output.css" rel="stylesheet">
+<title>Ejercicios Tailwind</title>
+</head>
+<body class="bg-gray-100 p-4 space-y-10 text-gray-800">
+<header class="bg-white shadow p-4 flex items-center justify-between rounded">
+<span class="font-bold text-lg">Mi Sitio</span>
+<nav class="flex gap-4"><a href="#" class="hover:text-blue-600">Inicio</a><a href="#" class="hover:text-blue-600">Acerca de</a></nav>
+</header>
+<section class="max-w-sm mx-auto bg-white p-6 rounded shadow text-center">
+<div class="w-24 h-24 bg-gray-300 rounded-full mx-auto"></div>
+<h2 class="font-bold text-lg mt-4">Daniel Martínez</h2>
+<p class="text-gray-500 text-sm">Desarrollador web</p>
+<button type="button" class="mt-4 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded">Ver perfil</button>
+</section>
+<section><ul class="max-w-md mx-auto space-y-3">
+<li class="bg-white border border-gray-300 rounded p-4 line-through text-gray-400">Tarea 1 completada</li>
+<li class="bg-white border border-gray-300 rounded p-4">Tarea 2 pendiente</li>
+<li class="bg-white border border-gray-300 rounded p-4">Tarea 3 pendiente</li>
+</ul></section>
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-white font-medium">
+<div class="bg-red-500 p-6 rounded">Tarjeta 1</div>
+<div class="bg-blue-500 p-6 rounded">Tarjeta 2</div>
+<div class="bg-green-500 p-6 rounded">Tarjeta 3</div>
+<div class="bg-yellow-500 p-6 rounded text-gray-900">Tarjeta 4</div>
+<div class="bg-purple-500 p-6 rounded">Tarjeta 5</div>
+<div class="bg-pink-500 p-6 rounded">Tarjeta 6</div>
+</section>
+<form class="max-w-md mx-auto bg-white p-6 rounded shadow space-y-4">
+<div><label for="nombre" class="block mb-1 text-sm font-medium">Nombre</label><input id="nombre" type="text" required class="w-full border border-gray-300 rounded p-2 focus:outline-none focus:border-blue-600"></div>
+<div><label for="correo" class="block mb-1 text-sm font-medium">Correo</label><input id="correo" type="email" required class="w-full border border-gray-300 rounded p-2 focus:outline-none focus:border-blue-600"></div>
+<div><label for="password" class="block mb-1 text-sm font-medium">Contraseña</label><input id="password" type="password" required class="w-full border border-gray-300 rounded p-2 focus:outline-none focus:border-blue-600"></div>
+<button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded">Registrarse</button>
+</form>
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="bg-white border border-gray-300 p-6 rounded flex flex-col justify-between">
+<div><h3 class="font-bold text-lg">Básico</h3><p class="mt-2 text-xl font-semibold">$20.000 <span class="text-sm font-normal text-gray-500">/ mes</span></p></div>
+<button type="button" class="mt-6 bg-gray-800 hover:bg-gray-900 text-white px-4 py-2 rounded w-fit">Elegir</button>
+</div>
+<div class="bg-white border-2 border-blue-600 shadow-lg p-6 rounded flex flex-col justify-between">
+<div><h3 class="font-bold text-lg text-blue-600">Pro</h3><p class="mt-2 text-xl font-semibold">$50.000 <span class="text-sm font-normal text-gray-500">/ mes</span></p></div>
+<button type="button" class="mt-6 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded w-fit">Elegir</button>
+</div>
+<div class="bg-white border border-gray-300 p-6 rounded flex flex-col justify-between">
+<div><h3 class="font-bold text-lg">Empresas</h3><p class="mt-2 text-xl font-semibold">$100.000 <span class="text-sm font-normal text-gray-500">/ mes</span></p></div>
+<button type="button" class="mt-6 bg-gray-800 hover:bg-gray-900 text-white px-4 py-2 rounded w-fit">Elegir</button>
+</div>
+</section>
+</body>
+</html>

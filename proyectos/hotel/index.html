@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Input radio (oculto al inicio del body) -->
+    <input type="radio" name="navegacion" id="tab-inicio" class="tab-input" checked>
+    <input type="radio" name="navegacion" id="tab-nosotros" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-servicios" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-portafolio" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-contacto" class="tab-input">
+
+    <!--header superior-->
+    <header>
+        <div class="logo-area">
+            <img src="data:image/jpeg;base64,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"
+                alt="">
+            <h1>Mi Hotel web</h1>
+        </div>
+
+        <div class="header-info">
+            <span>Panel de Control</span>
+        </div>
+    </header>
+
+    <!--Contenedor general de la pagina-->
+    <div class="app-container">
+        <!--navegacion lateral (izquierda)-->
+        <aside>
+            <h3>Menu Principal</h3>
+            <label for="tab-inicio" class="tab-label">Inicio </label>
+            <label for="tab-nosotros" class="tab-label">nosotros </label>
+            <label for="tab-servicios" class="tab-label">servicios </label>
+            <label for="tab-portafolio" class="tab-label">portafolio </label>
+            <label for="tab-contacto" class="tab-label">contacto</label>
+        </aside>
+
+        <main><!--contenido principal-->
+            <!--panel inicio-->
+            <div id="panel-inicio" class="content-panel">
+                <h2>Bienvenido al inicio de tus viajes</h2>
+                <p>
+                    "Tu refugio perfecto para desconectar de la rutina."
+                    nuestro oasis de comodidad
+                    "Descubre el descanso que mereces de cada rincón."
+                </p>
+                <img src="https://media.istockphoto.com/id/104731717/es/foto/complejo-tur%C3%ADstico-de-lujo.jpg?s=612x612&w=0&k=20&c=16fmL6gv7E8ZgCCVDClop46wLaxarU4I5G5yxvX9mFw=" 
+                alt="">
+            </div>
+            <!--panel nosotros-->
+            <div id="panel-nosotros" class="content-panel">
+                <h2>Sobre nosotros</h2>
+                <p>
+                    ofrecemos soluciones de alojamiento diseñadas para que encuentres el lugar perfecto para descansar y
+                    disfrutar de cada viaje. Nuestro objetivo es brindarte una experiencia fácil, cómoda y confiable
+                    desde la búsqueda hasta la elección de tu hotel.
+                </p>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKZvR9mWvWavH4-JvcUl92369Kz94qpFGdMFdj7XN2SGC1I0_mHzAB8FI&s=10"
+                 alt="">
+                
+            </div>
+            <!--panel servicios-->
+            <div id="panel-servicios" class="content-panel">
+                <h2>Sobre nuestros servicios</h2>
+                <p>
+                    creemos que cada viaje merece una experiencia inolvidable. Somos una plataforma dedicada a
+                    ayudarte a encontrar el alojamiento ideal para disfrutar de tus vacaciones, viajes de negocios o
+                    escapadas especiales.
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnq3PAIAWShfT8oqrluYHbnP4QCQbOCmMxir3TS7GFmigOPUhQ2tGVxgc&s=10"
+                     alt="">
+
+
+                </p>
+            </div>
+            <!--panel portafolio-->
+            <div id="panel-portafolio" class="content-panel">
+                <h2>Fortafolios de proyectos</h2>
+                <p>
+                    te ofrecemos diferentes opciones de alojamiento para que disfrutes de experiencias únicas en cada
+                    destino. Nuestro portafolio reúne alternativas para quienes buscan descanso, comodidad, aventura o
+                    viajes de negocios.
+                </p>
+                <img src="img/imagen-1.pdf"
+                 alt="">
+            </div>
+            <!--panel contactos-->
+            <div id="panel-contacto" class="content-panel">
+                <h2>Contáctanos</h2>
+                <p>
+                    queremos ayudarte a encontrar el alojamiento ideal para tu próximo viaje. Si tienes preguntas sobre
+                    nuestros hoteles, necesitas información sobre los servicios o deseas recibir asesoría, no dudes en
+                    comunicarte con nosotros.
+                </p>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRafrmwe63_J2RsaORgvKzPR6fHQ8L_9iAoUmgTGz49rw&s=10"
+                 alt="">
+            </div>
+        </main>
+
+    </div>
+
+</body>
+
+</html>

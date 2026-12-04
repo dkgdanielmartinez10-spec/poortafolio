@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(152, 228, 252);
+    margin: 0;
+    font-family: arial, sans-serif;
+}
+nav{
+    background-color: rgb(102, 207, 233);
+    width: 80%;
+    margin: 22px auto;
+    padding: 19px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h2{ margin: 0; }
+nav a{ text-decoration: none; margin-left: 12px; }
+h1, h2, p{ text-align: center; }
+button{ display: block; margin: 0 auto; padding: 10px 20px; }
+.targetas{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+}
+.tarjeta{ flex: 1; min-width: 220px; max-width: 320px; }

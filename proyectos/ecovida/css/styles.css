@@ -1,0 +1,13 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f5f7f5;color:#222}
+a{text-decoration:none;color:inherit}
+.header,.menu,.categorias{display:flex;flex-wrap:wrap;gap:20px}
+.header{justify-content:space-between;padding:20px 5%;background:#2f6b3f;color:#fff}
+.hero{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding:40px 5%}
+.hero-info{max-width:520px}.hero-caja{font-size:90px}
+.btn-leer{display:inline-block;margin-top:15px;padding:10px 20px;background:#2f6b3f;color:#fff;border-radius:5px}
+.categorias{padding:0 5%}
+.contenedor-articulos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:20px 5%}
+.tarjeta{background:#fff;border-radius:8px;overflow:hidden}
+.tarjeta-imagen{height:120px;display:flex;align-items:center;justify-content:center;background:#d4f0e3}
+.tarjeta-cuerpo{padding:15px}
