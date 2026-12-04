@@ -21,7 +21,8 @@
     box-sizing: border-box; }
 body { 
     background: var(--fondo); 
-    color: var(--texto); font-family: 
+    color: var(--texto); 
+    font-family: 
     Arial, sans-serif; line-height: 1.5; }
 
 a { text-decoration: none; 
@@ -294,6 +295,11 @@ img, iframe { max-width: 100%; }
         gap: 6px; }
 }
 @media (max-width: 900px) { 
+    .presentacion{
+        flex-direction: column-reverse;
+    }
     .presentacion .foto { 
+    
         margin: 0 auto; } 
     }
+    
